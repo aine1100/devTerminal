@@ -4,6 +4,8 @@ DevTerm - GUI tool for automating Git and Docker actions
 Main entry point for the application
 """
 
+import utils.transport
+import utils.session
 import sys
 import os
 from pathlib import Path
@@ -21,7 +23,7 @@ except ImportError as e:
     sys.exit(1)
 
 def main():
-    """Main application entry point"""
+    """Main application entry point this is the app"""
     app = QApplication(sys.argv)
     app.setApplicationName("DevTerm")
     app.setApplicationVersion("1.0.0")

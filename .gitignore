@@ -27,7 +27,6 @@ wheels/
 MANIFEST
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,3 +42,5 @@ config.json
 
 # Logs
 *.log
+config.bat
+node_modules
